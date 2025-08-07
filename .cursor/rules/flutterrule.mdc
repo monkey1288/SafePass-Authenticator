@@ -1,0 +1,57 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+# Flutter 项目 Cursor 最佳实践规则
+
+## 语言
+界面中默认显示的语言都是英语
+
+## 代码组织规则
+- 文件不超过300行，超过则拆分为多个文件
+- 函数和组件不超过100行，超过则拆分为多个小函数或组件
+- 单个方法不超过50行，保持方法简洁明了
+- 按照项目现有的文件结构组织新代码:
+  - `lib/screens/` 存放页面
+  - `lib/widgets/` 存放可复用组件
+  - `lib/utils/` 存放工具类和函数
+
+## 命名规则
+- 使用驼峰命名法:
+  - 类名和枚举使用大驼峰 (UpperCamelCase)
+  - 变量、函数和实例使用小驼峰 (lowerCamelCase)
+- 文件名使用蛇形命名法 (snake_case)，例如: `home_screen.dart`
+- 组件和页面文件以其主要功能命名，例如: `login_screen.dart`, `user_profile_widget.dart`
+
+## StatelessWidget 和 StatefulWidget 使用规则
+- 优先使用 StatelessWidget，只在必要时使用 StatefulWidget
+- 将复杂的 StatefulWidget 拆分为多个小部件
+- 使用 const 构造函数优化性能
+
+## 状态管理规则
+- 根据项目现有架构选择一致的状态管理方案
+- 避免在 Widget 树中传递过多参数
+- 使用 Provider/Bloc/GetX 等状态管理工具隔离 UI 和业务逻辑
+
+## 异步操作规则
+- 使用 async/await 而非原始的 Future 链式调用
+- 正确处理错误和异常
+- 使用 FutureBuilder 和 StreamBuilder 显示异步数据
+
+## UI 规则
+- 使用主题统一样式，避免硬编码颜色和尺寸
+- 响应式设计，避免固定尺寸
+- 使用 MediaQuery 适配不同屏幕
+
+## 资源管理规则
+- 图片和资源文件放在 assets 文件夹下并在 pubspec.yaml 中声明
+- 字体文件放在 fonts 文件夹下并在 pubspec.yaml 中声明
+
+## 本地化规则
+- 使用 flutter_localizations 支持多语言
+- 文本字符串不硬编码，使用本地化资源
+
+
+
+
