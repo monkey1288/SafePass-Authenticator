@@ -44,7 +44,7 @@ class AboutScreen extends StatelessWidget {
 
               // App Name
               Text(
-                '2FAuthenticator',
+                'SafePass Authenticator',
                 style: TextStyle(
                   fontSize: 28,
                   fontWeight: FontWeight.bold,
@@ -93,7 +93,7 @@ class AboutScreen extends StatelessWidget {
 
               // Copyright text
               Text(
-                '© 2024 2FAuthenticator. All rights reserved.',
+                '© 2025 SafePass Authenticator. All rights reserved.',
                 style: TextStyle(
                   fontSize: 12,
                   color: Theme.of(

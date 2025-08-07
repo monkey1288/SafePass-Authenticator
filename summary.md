@@ -1,8 +1,8 @@
-# Flutter Authenticator App 项目总结
+# SafePass Authenticator 项目总结
 
 ## 项目概述
 
-Flutter Authenticator App 是一个基于 Flutter 框架开发的双因素验证（2FA）应用程序，允许用户安全地管理和生成用于账户验证的一次性密码（TOTP）。该应用程序设计简洁、功能完整，支持多种账户的添加和管理。
+SafePass Authenticator 是一个基于 Flutter 框架开发的双因素验证（2FA）应用程序，允许用户安全地管理和生成用于账户验证的一次性密码（TOTP）。该应用程序设计简洁、功能完整，支持多种账户的添加和管理。
 
 ## 核心功能
 

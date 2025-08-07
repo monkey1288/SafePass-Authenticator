@@ -1,24 +1,23 @@
-# 2FAuthenticator
-<p>
-  <img src = "https://raw.githubusercontent.com/yannn001/Flutter-Authenticator-App/main/assets/icon.png" width= 200/>
-</p>
+# SafePass Authenticator
 
-  ![GitHub Releases](https://img.shields.io/github/downloads/yannn001/Flutter-Authenticator-App/total)
-  ![GitHub release](https://img.shields.io/github/v/release/yannn001/Flutter-Authenticator-App)
+![GitHub Downloads](https://img.shields.io/github/downloads/monkey1288/SafePass-Authenticator/total)
+![GitHub Release](https://img.shields.io/github/v/release/monkey1288/SafePass-Authenticator?include_prereleases&label=release)
 
+Repository: https://github.com/monkey1288/SafePass-Authenticator
 
-This is a **simple yet effective Flutter-based Authenticator App** that allows users to manage **TOTP (Time-based One-Time Password)** accounts. It functions similarly to Google Authenticator, providing secure, time-sensitive codes for two-factor authentication.
+SafePass Authenticator is a simple, privacy-focused Flutter app for managing TOTP (Time-based One-Time Password) accounts. It works like Google Authenticator, generating secure, time-sensitive codes for two-factor authentication.
 
 ---
 
 ## ✨ Features
 
-- 📱 **Add Accounts via QR Code Scanner**
-- 🔑 **Manually Add Accounts using Key and Issuer**
-- ⏱️ **Generate TOTP Codes (Time-based One-Time Passwords)**
-- 🗑️ **Delete Saved Accounts**
-- 🎨 **Simple and Clean UI**
-- More to be added...
+- 📱 **Add accounts via QR code scanner**
+- 🔑 **Manually add accounts** with key and issuer
+- ⏱️ **Generate TOTP codes** (Time-based One-Time Passwords)
+- 🗑️ **Delete saved accounts**
+- 🌓 **Dark mode toggle**
+- 📦 **Import/Export backup** of accounts
+- 🎨 **Clean, responsive UI**
 
 ---
 
@@ -33,7 +32,7 @@ This is a **simple yet effective Flutter-based Authenticator App** that allows u
 ## 🚀 Getting Started
 
 ### Prerequisites
-- Flutter SDK installed (v3.x recommended)
+- Flutter SDK (v3.x recommended)
 - Compatible IDE (VS Code, Android Studio, etc.)
 - A physical or emulated Android/iOS device
 
@@ -41,48 +40,40 @@ This is a **simple yet effective Flutter-based Authenticator App** that allows u
 
 1. Clone this repository:
 
-    ```bash
-    git clone https://github.com/yannn001/Flutter-Authenticator-App.git
-    ```
+```bash
+git clone https://github.com/monkey1288/SafePass-Authenticator.git
+```
 
 2. Navigate to the project directory:
 
-    ```bash
-    cd Flutter-Authenticator-App
-    ```
+```bash
+cd SafePass-Authenticator
+```
 
 3. Install dependencies:
 
-    ```bash
-    flutter pub get
-    ```
+```bash
+flutter pub get
+```
 
 4. Run the app:
 
-    ```bash
-    flutter run
-    ```
+```bash
+flutter run
+```
 
 ---
 
+## 💾 Backup and Restore
+- Use the in-app Import/Export feature (Settings) to back up or restore your accounts.
+- Keep your backups in a safe place. Treat them as sensitive data.
+
+---
 
 ## 💡 Future Enhancements
-
-- ☁️ Cloud Backup for Accounts
-- 📁 Import/Export Accounts
-
----
-
-## 👤 Author
-
-**Yannn001**  
-- [GitHub Profile](https://github.com/yannn001)
+- ☁️ Cloud backup and sync
 
 ---
 
 ## 📄 License
-
-This project is licensed under the [MIT License](LICENSE).
-
----
-
+This project is licensed under the MIT License.
